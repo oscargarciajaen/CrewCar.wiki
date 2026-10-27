@@ -16,7 +16,7 @@ Si alguno de los miembros está abrumado, bloqueado o sobrecargado se volverá a
 
 ### Herramientas
 
-- *Editores de código:*
+- *Editores de código:* VS Code, IntelliJ
 - *Herramientas de diseño:* Figma
 - *Software de pruebas:*
 - *Servicios externos:* 
