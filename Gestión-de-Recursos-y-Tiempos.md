@@ -1,6 +1,3 @@
-
-# Gestión de Recursos y Tiempos
-
 ## 1. Introducción
 
 El proyecto se organiza en 6 sprints de una semana, siguiendo una metodología ágil Scrum. Cada sprint tiene un objetivo verificable y unos entregables concretos que permiten comprobar el progreso del desarrollo.
